@@ -16,7 +16,3 @@ de editor para que sea más fácil llevarlos de un proyecto a otro.
 - **Herramientas** · Extensiones del editor y paquetes Unity.
 
 </details>
-
-## Contacto
-
-[LinkedIn](https://www.linkedin.com/in/TU_PERFIL/) · [Correo](mailto:tu-correo@ejemplo.com)
